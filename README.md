@@ -1,7 +1,7 @@
 # zkteco
 
 [![crates.io](https://img.shields.io/crates/v/zkteco.svg)](https://crates.io/crates/zkteco)
-[![docs.rs](https://docs.rs/zkteco/badge.svg)](https://github.com/msaied/zkteco-rs)
+[![docs.rs](https://docs.rs/zkteco/badge.svg)](https://docs.rs/zkteco)
 [![license](https://img.shields.io/crates/l/zkteco.svg)](https://github.com/msaied/zkteco-rs/blob/main/LICENSE)
 
 A pure-Rust, synchronous client for **ZKTeco** biometric attendance and
