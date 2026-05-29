@@ -1,0 +1,21 @@
+[package]
+name = "zkteco"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.74"
+description = "A pure-Rust client for ZKTeco biometric attendance / access-control terminals (TCP/UDP protocol). A faithful port of the Python `pyzk` library."
+authors = ["Mohamed Saied <m.saied2024@gmail.com>"]
+license = "GPL-2.0-or-later"
+repository = "https://github.com/msaied/zkteco-rs"
+homepage = "https://github.com/msaied/zkteco-rs"
+documentation = "https://docs.rs/zkteco"
+readme = "README.md"
+keywords = ["zkteco", "attendance", "biometric", "fingerprint", "rfid"]
+categories = ["network-programming", "hardware-support"]
+exclude = ["/.github", "/.git"]
+
+[dependencies]
+# Only the calendar parts of `chrono` are needed (no system clock, no serde) so the
+# crate stays lightweight for downstream users. Timestamps from the device are
+# converted to `chrono::NaiveDateTime`.
+chrono = { version = "0.4", default-features = false }
