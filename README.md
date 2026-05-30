@@ -3,6 +3,7 @@
 [![crates.io](https://img.shields.io/crates/v/zkteco.svg)](https://crates.io/crates/zkteco)
 [![docs.rs](https://docs.rs/zkteco/badge.svg)](https://docs.rs/zkteco)
 [![license](https://img.shields.io/crates/l/zkteco.svg)](https://github.com/msaied/zkteco-rs/blob/main/LICENSE)
+![Crates.io Total Downloads](https://img.shields.io/crates/d/zkteco?style=flat&color=4eb807)
 
 A pure-Rust, synchronous client for **ZKTeco** biometric attendance and
 access-control terminals — the fingerprint / RFID / face devices that speak the
